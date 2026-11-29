@@ -1,0 +1,373 @@
+EmployeeID,EmployeeName,StoreID,JobTitle,HireDate,EmploymentType
+E0001,Rosa Hughes,S001,Senior Sales Associate,2016-04-12,Full-time
+E0002,Ivan Cruz,S001,Tech Specialist,2023-08-03,Full-time
+E0003,Noah Hughes,S001,Sales Associate,2017-01-18,Full-time
+E0004,Ivan Nguyen,S001,Sales Associate,2018-03-25,Full-time
+E0005,Kira Young,S001,Senior Sales Associate,2016-01-27,Full-time
+E0006,Vera Diaz,S001,Sales Associate,2018-05-31,Full-time
+E0007,Mateo Ito,S001,Sales Associate,2019-11-09,Part-time
+E0008,Hiro Hayes,S001,Tech Specialist,2022-01-05,Full-time
+E0009,Nina Grant,S001,Senior Sales Associate,2023-01-18,Part-time
+E0010,Elena Baker,S001,Senior Sales Associate,2023-11-25,Full-time
+E0011,Omar Flores,S001,Tech Specialist,2016-11-22,Full-time
+E0012,Xavier Foster,S001,Sales Associate,2023-02-16,Full-time
+E0013,Elena Ueda,S001,Sales Associate,2018-12-29,Full-time
+E0014,Kira Okafor,S001,Senior Sales Associate,2018-09-29,Full-time
+E0015,Jade Hughes,S001,Assistant Store Manager,2023-03-06,Full-time
+E0016,Omar Ellis,S001,Cashier,2016-08-17,Full-time
+E0017,Elena Gupta,S001,Sales Associate,2019-01-01,Part-time
+E0018,Noah Vargas,S001,Senior Sales Associate,2019-07-12,Full-time
+E0019,Diego Evans,S001,Cashier,2023-03-18,Full-time
+E0020,Ivan Ito,S001,Sales Associate,2022-04-18,Part-time
+E0021,Zane Lopez,S001,Sales Associate,2022-07-18,Full-time
+E0022,Fatima Cruz,S002,Assistant Store Manager,2021-09-18,Part-time
+E0023,Kira Carter,S002,Cashier,2017-09-18,Full-time
+E0024,Yara Ueda,S002,Senior Sales Associate,2020-04-25,Part-time
+E0025,Aisha Walsh,S002,Senior Sales Associate,2022-03-16,Part-time
+E0026,Rosa Brooks,S002,Tech Specialist,2022-01-08,Full-time
+E0027,Kira Okafor,S002,Sales Associate,2020-11-15,Full-time
+E0028,Gabe Brooks,S002,Tech Specialist,2018-12-14,Full-time
+E0029,Tara Ellis,S002,Cashier,2023-01-05,Full-time
+E0030,Xavier Brooks,S002,Senior Sales Associate,2017-09-18,Full-time
+E0031,Aisha Ueda,S002,Assistant Store Manager,2021-12-12,Full-time
+E0032,Tara Hughes,S002,Sales Associate,2020-01-26,Full-time
+E0033,Farid Zhang,S002,Cashier,2016-11-18,Full-time
+E0034,Isla Evans,S002,Sales Associate,2021-12-21,Full-time
+E0035,Quinn Reyes,S003,Assistant Store Manager,2017-11-07,Part-time
+E0036,Ivan Brooks,S003,Sales Associate,2018-05-17,Part-time
+E0037,Zane Walsh,S003,Sales Associate,2019-06-30,Full-time
+E0038,Chloe Diaz,S003,Sales Associate,2021-10-20,Full-time
+E0039,Lena Singh,S003,Sales Associate,2016-03-27,Full-time
+E0040,Dev Hughes,S003,Sales Associate,2016-10-17,Full-time
+E0041,Elena Reyes,S003,Sales Associate,2019-09-15,Full-time
+E0042,Ivan Evans,S003,Tech Specialist,2018-05-27,Part-time
+E0043,Ethan Hughes,S003,Cashier,2022-06-18,Part-time
+E0044,Grace Diaz,S003,Cashier,2018-02-18,Full-time
+E0045,Diego Flores,S003,Sales Associate,2020-08-10,Part-time
+E0046,  Grace Baker ,S003,Tech Specialist,2023-03-31,Full-time
+E0047,Priya Gupta,S003,Sales Associate,2017-03-23,Full-time
+E0048,Leo Ito,S004,Sales Associate,2020-09-24,Full-time
+E0049,Chloe Carter,S004,Cashier,2016-11-04,Part-time
+E0050,Ivan Ellis,S004,Senior Sales Associate,2016-07-26,Full-time
+E0051,Kira Nguyen,S004,Sales Associate,2018-08-26,Full-time
+E0052,Dev Foster,S004,Sales Associate,2020-06-30,Full-time
+E0053,Diego Jensen,S004,Assistant Store Manager,2018-12-22,Full-time
+E0054,Fatima Evans,S004,Assistant Store Manager,2022-03-26,Full-time
+E0055,Lena Zhang,S004,Sales Associate,2016-08-27,Full-time
+E0056,Dev Tan,S004,Tech Specialist,2016-08-22,Full-time
+E0057,Kira Baker,S004,Cashier,2021-12-15,Part-time
+E0058,Elena Ueda,S004,Sales Associate,2018-01-31,Full-time
+E0059,Hiro Grant,S004,Cashier,2020-07-11,Full-time
+E0060,Nina Cruz,S004,Senior Sales Associate,2016-06-11,Full-time
+E0061,Umar Hayes,S005,Senior Sales Associate,2021-11-11,Full-time
+E0062,Priya Ito,S005,Tech Specialist,2019-07-10,Full-time
+E0063,Diego Khan,S005,Tech Specialist,2019-05-13,Part-time
+E0064,Diego Ueda,S005,Assistant Store Manager,2016-02-08,Part-time
+E0065,Ivan Gupta,S005,Assistant Store Manager,2016-10-27,Full-time
+E0066,Elena Grant,S005,Sales Associate,2019-11-30,Full-time
+E0067,Ivan Young,S005,Sales Associate,2020-11-29,Full-time
+E0068,Hana Adams,S006,Assistant Store Manager,2023-05-02,Full-time
+E0069,Grace Grant,S006,Senior Sales Associate,2023-06-10,Full-time
+E0070,Jade Evans,S006,Sales Associate,2017-03-14,Full-time
+E0071,Noah Walsh,S006,Senior Sales Associate,2019-11-05,Full-time
+E0072,Quinn Grant,S006,Sales Associate,2021-06-24,Part-time
+E0073,Bruno Ellis,S006,Sales Associate,2023-02-11,Full-time
+E0074,Quinn Foster,S006,Sales Associate,2017-06-19,Part-time
+E0075,Jade Adams,S007,Senior Sales Associate,2020-10-17,Full-time
+E0076,Jamal Singh,S007,Assistant Store Manager,2023-10-01,Full-time
+E0077,Jamal Nguyen,S007,Sales Associate,2022-03-13,Full-time
+E0078,Wei Gupta,S007,Sales Associate,2016-06-12,Full-time
+E0079,Jade Grant,S007,Tech Specialist,2019-12-19,Part-time
+E0080,Priya Flores,S007,Assistant Store Manager,2017-09-25,Full-time
+E0081,Alicia Adams,s007,Tech Specialist,2017-12-26,Full-time
+E0082,Priya Ito,S007,Assistant Store Manager,2020-08-13,Full-time
+E0083,Carmen Flores,S007,Tech Specialist,2020-04-15,Full-time
+E0084,Wei Jensen,S007,Sales Associate,2021-02-28,Part-time
+E0085,Ben Walsh,S007,Cashier,2018-07-02,Full-time
+E0086,Rosa Lopez,S007,Sales Associate,2016-10-11,Full-time
+E0087,Vera Adams,S007,Sales Associate,2022-01-05,Full-time
+E0088,Lena Ito,S007,Assistant Store Manager,2018-01-01,Full-time
+E0089,Umar Nguyen,S007,Senior Sales Associate,2019-11-16,Full-time
+E0090,Kofi Gupta,S007,Senior Sales Associate,2020-04-26,Full-time
+E0091,Hana Hayes,S007,Tech Specialist,2016-01-07,Part-time
+E0092,Maya Lopez,S007,Tech Specialist,2023-07-09,Full-time
+E0093,Nina Khan,S007,Assistant Store Manager,2019-09-14,Full-time
+E0094,Gabe Jensen,S007,Sales Associate,2019-05-15,Full-time
+E0095,Sam Singh,S007,Sales Associate,2023-10-26,Full-time
+E0096,Leo Ueda,S008,Sales Associate,2020-04-01,Full-time
+E0097,Tara Jensen,S008,Sales Associate,2016-01-02,Full-time
+E0098,Umar Okafor,S008,Tech Specialist,2022-10-20,Full-time
+E0099,Ethan Carter,S008,Tech Specialist,2021-09-24,Part-time
+E0100,Farid Jensen,S008,Tech Specialist,2017-11-26,Full-time
+E0101,Farid Ellis,S008,Senior Sales Associate,2019-10-04,Part-time
+E0101,Farid Ellis,S008,Senior Sales Associate,2019-10-04,Part-time
+E0102,Omar Carter,S008,Sales Associate,2019-06-25,Full-time
+E0103,Ethan Ueda,S008,Sales Associate,2018-09-29,Part-time
+E0104,Kofi Gupta,S008,Sales Associate,2020-08-24,Part-time
+E0105,Priya Evans,S008,Sales Associate,2020-06-24,Full-time
+E0106,Bruno Hughes,S008,Sales Associate,2017-03-12,Full-time
+E0107,Diego Baker,S008,Assistant Store Manager,2021-10-22,Full-time
+E0108,Diego Evans,S008,Cashier,2017-05-12,Part-time
+E0109,Mateo Khan,S009,Tech Specialist,2022-04-08,Part-time
+E0110,Gabe Nguyen,S009,Cashier,2022-11-14,Part-time
+E0111,Ethan Okafor,S009,Senior Sales Associate,2017-10-13,Full-time
+E0112,Rosa Brooks,S009,Sales Associate,2023-02-24,Part-time
+E0113,Rosa Okafor,S009,Senior Sales Associate,2018-09-06,Full-time
+E0114,Vera Khan,S009,Sales Associate,2019-01-17,Part-time
+E0115,Omar Murphy,S009,Sales Associate,2017-09-09,Full-time
+E0116,Alicia Nguyen,S009,Tech Specialist,2016-09-20,Full-time
+E0117,Noah Ellis,S009,Senior Sales Associate,2016-09-12,Full-time
+E0118,Ben Flores,S009,Cashier,2022-07-20,Part-time
+E0119,Aisha Lopez,S009,Senior Sales Associate,2021-05-07,Full-time
+E0120,Ivan Zhang,S009,Sales Associate,2020-09-12,Part-time
+E0121,Fatima Hughes,S009,Tech Specialist,,Full-time
+E0122,Vera Walsh,S010,Senior Sales Associate,2020-05-11,Full-time
+E0123,Diego Hayes,S010,Sales Associate,2017-11-07,Full-time
+E0124,Zane Tan,S010,Senior Sales Associate,2016-04-20,Full-time
+E0125,Bruno Evans,S010,Sales Associate,2023-03-17,Part-time
+E0126,Yara Khan,S010,Sales Associate,2018-12-01,Full-time
+E0127,Rosa Brooks,S010,Sales Associate,2020-04-01,Part-time
+E0128,Ethan Adams,S010,Sales Associate,2016-12-01,Part-time
+E0129,Omar Vargas,S010,Sales Associate,2019-12-04,Full-time
+E0130,Ben Hughes,S010,Assistant Store Manager,2016-06-13,Full-time
+E0131,Priya Evans,S010,Sales Associate,2017-09-16,Full-time
+E0132,Diego Young,S010,Sales Associate,2018-06-11,Full-time
+E0133,Mateo Zhang,S010,Sales Associate,2022-10-17,Part-time
+E0134,Tara Diaz,S010,Tech Specialist,2017-11-01,Full-time
+E0135,Yara Murphy,S011,Assistant Store Manager,2022-06-16,Part-time
+E0136,Priya Diaz,S011,Sales Associate,2022-08-22,Full-time
+E0137,Mateo Carter,S011,Sales Associate,2023-09-03,Full-time
+E0138,Wei Singh,S011,Assistant Store Manager,2016-06-17,Full-time
+E0139,Vera Adams,S011,Sales Associate,2021-09-03,Part-time
+E0140,Bruno Lopez,S011,Cashier,2017-03-08,Full-time
+E0141,Jamal Nguyen,S011,Cashier,2023-12-07,Full-time
+E0142,Rosa Ueda,S012,Senior Sales Associate,2023-04-18,Part-time
+E0143,Diego Nguyen,S012,Senior Sales Associate,2021-06-03,Part-time
+E0144,Priya Ellis,S012,Senior Sales Associate,2019-08-13,Part-time
+E0145,Priya Brooks,S012,Sales Associate,2021-01-20,Full-time
+E0146,Vera Adams,S012,Senior Sales Associate,2020-04-01,Full-time
+E0147,Noah Lopez,S012,Sales Associate,2021-06-20,Part-time
+E0148,Rosa Singh,S012,Sales Associate,2022-09-07,Full-time
+E0149,Priya Zhang,S013,Assistant Store Manager,2016-12-16,Full-time
+E0150,Ethan Vargas,S013,Senior Sales Associate,2018-09-11,Part-time
+E0151,Farid Jensen,S013,Sales Associate,2016-03-11,Full-time
+E0152,Lena Lopez,S013,Tech Specialist,2019-06-08,Full-time
+E0153,Jade Khan,S013,Senior Sales Associate,2020-10-08,Full-time
+E0154,Quinn Hughes,S013,Senior Sales Associate,2019-06-09,Full-time
+E0155,Ivan Brooks,S013,Sales Associate,2017-05-04,Full-time
+E0156,Rosa Zhang,S013,Sales Associate,2021-06-06,Full-time
+E0157,Sam Diaz,S013,Tech Specialist,2022-09-10,Part-time
+E0158,Leo Jensen,S013,Sales Associate,2020-01-18,Full-time
+E0159,Carmen Baker,S013,Senior Sales Associate,2019-01-28,Full-time
+E0160,Fatima Diaz,S013,Tech Specialist,2017-06-01,Part-time
+E0161,Ethan Okafor,S013,Senior Sales Associate,2021-04-06,Full-time
+E0162,Ethan Diaz,S013,Assistant Store Manager,2018-10-31,Part-time
+E0163,Kofi Vargas,S013,Sales Associate,2016-10-30,Full-time
+E0164,Tara Cruz,S013,Sales Associate,2022-04-24,Part-time
+E0165,Mateo Ueda,S013,Sales Associate,2020-08-31,Part-time
+E0166,Yara Okafor,S013,Sales Associate,2021-11-10,Part-time
+E0167,Bruno Jensen,S013,Sales Associate,2022-08-07,Full-time
+E0168,Noah Vargas,S013,Sales Associate,2017-02-10,Full-time
+E0169,Priya Foster,S013,Tech Specialist,2017-10-05,Full-time
+E0170,Chloe Young,S014,Sales Associate,2020-07-31,Full-time
+E0171,Sam Young,S014,Sales Associate,2018-08-06,Full-time
+E0172,Omar Hayes,S014,Cashier,2016-10-18,Full-time
+E0173,Maya Nguyen,S014,Tech Specialist,2022-08-12,Full-time
+E0174,Rosa Ellis,S014,Sales Associate,2017-09-02,Full-time
+E0175,Mateo Zhang,S014,Sales Associate,2019-06-13,Part-time
+E0176,Hiro Okafor,S014,Assistant Store Manager,2020-12-03,Full-time
+E0177,Gabe Singh,S014,Tech Specialist,2019-01-20,Full-time
+E0178,Bruno Zhang,S014,Sales Associate,2016-06-12,Full-time
+E0179,Omar Walsh,S014,Sales Associate,2017-01-09,Part-time
+E0180,Rosa Tan,S014,Senior Sales Associate,2016-03-25,Full-time
+E0181,Hana Vargas,S014,Tech Specialist,2021-04-11,Full-time
+E0182,Bruno Vargas,S014,Sales Associate,2022-07-25,Part-time
+E0183,Wei Nguyen,S015,Assistant Store Manager,2021-04-09,Full-time
+E0184,Vera Nguyen,S015,Tech Specialist,2017-10-20,Full-time
+E0185,Jade Baker,S015,Sales Associate,2020-06-28,Full-time
+E0186,Hiro Brooks,S015,Sales Associate,2019-08-17,Full-time
+E0187,Ivan Okafor,S015,Senior Sales Associate,2016-01-05,Full-time
+E0188,Nina Brooks,S015,Sales Associate,2020-01-21,Full-time
+E0189,Noah Ito,S015,Sales Associate,2016-07-30,Full-time
+E0190,Fatima Diaz,S015,Assistant Store Manager,2020-11-29,Full-time
+E0191,Kira Jensen,S015,Senior Sales Associate,2018-09-07,Full-time
+E0192,Omar Ellis,S015,Senior Sales Associate,2017-01-16,Part-time
+E0193,Jamal Patel,S015,Senior Sales Associate,2017-04-26,Part-time
+E0194,Rosa Nguyen,S015,Sales Associate,2023-11-29,Part-time
+E0195,Diego Singh,S015,Assistant Store Manager,2018-09-25,Full-time
+E0196,Gabe Zhang,S016,Sales Associate,2022-09-21,Part-time
+E0197,Alicia Khan,S016,Cashier,2019-02-05,Part-time
+E0198,Sam Zhang,S016,Senior Sales Associate,2016-01-11,Full-time
+E0199,Fatima Flores,S016,Senior Sales Associate,2023-05-27,Full-time
+E0200,Vera Singh,S016,Senior Sales Associate,2019-11-14,Part-time
+E0201,MAYA YOUNG,S016,Sales Associate,2019-08-11,Full-time
+E0202,Carmen Khan,S016,Sales Associate,2020-08-09,Part-time
+E0203,Yara Walsh,S016,Tech Specialist,2020-04-10,Part-time
+E0204,Fatima Baker,S016,Tech Specialist,2017-09-15,Full-time
+E0205,Grace Flores,S016,Assistant Store Manager,2019-09-21,Part-time
+E0206,Aisha Zhang,S016,Sales Associate,2021-02-14,Full-time
+E0207,Elena Patel,S016,Cashier,2017-09-24,Part-time
+E0208,Zane Vargas,S016,Sales Associate,2022-12-27,Full-time
+E0209,Ivan Murphy,S017,Sales Associate,2023-07-25,Part-time
+E0210,Ivan Baker,S017,Senior Sales Associate,2021-06-21,Full-time
+E0211,Sam Hughes,S017,Sales Associate,2023-09-04,Part-time
+E0212,Grace Okafor,S017,Sales Associate,2017-02-07,Full-time
+E0213,Carmen Khan,S017,Sales Associate,2016-04-28,Part-time
+E0214,Bruno Evans,S017,Sales Associate,2020-03-15,Full-time
+E0215,Leo Foster,S017,Sales Associate,2023-08-24,Full-time
+E0216,Nina Walsh,S018,Senior Sales Associate,2020-04-15,Full-time
+E0217,Omar Okafor,S018,Cashier,2017-08-09,Full-time
+E0218,Aisha Grant,S018,Senior Sales Associate,2023-06-24,Part-time
+E0219,Ivan Foster,S018,Cashier,2023-08-07,Full-time
+E0220,Tara Vargas,S018,Assistant Store Manager,2022-08-03,Part-time
+E0221,Tara Gupta,S018,Tech Specialist,2021-02-14,Part-time
+E0222,Priya Murphy,S018,Cashier,2017-03-12,Full-time
+E0223,Sam Adams,S019,Senior Sales Associate,2023-11-04,Part-time
+E0224,Aisha Tan,S019,Tech Specialist,2019-01-29,Part-time
+E0225,Mateo Zhang,S019,Tech Specialist,2016-07-19,Full-time
+E0226,Omar Ueda,S019,Cashier,2019-03-18,Part-time
+E0227,Nina Ito,S019,Sales Associate,2018-02-17,Full-time
+E0228,Isla Vargas,S019,Tech Specialist,2023-05-24,Full-time
+E0229,Tara Carter,S019,Senior Sales Associate,2016-06-10,Full-time
+E0230,Farid Hayes,S019,Senior Sales Associate,2017-06-22,Full-time
+E0231,Maya Evans,S019,Tech Specialist,2017-12-20,Part-time
+E0232,Hana Reyes,S019,Cashier,2020-02-07,Part-time
+E0233,Ethan Carter,S019,Cashier,2018-11-18,Full-time
+E0234,Diego Cruz,S019,Cashier,2017-04-16,Full-time
+E0235,Zane Flores,S019,Assistant Store Manager,2023-08-02,Part-time
+E0236,Aisha Ito,S019,Sales Associate,2020-06-04,Full-time
+E0237,Quinn Tan,S019,Senior Sales Associate,2023-07-18,Full-time
+E0238,Grace Walsh,S019,Senior Sales Associate,2020-03-01,Full-time
+E0239,Umar Hayes,S019,Sales Associate,2022-04-18,Full-time
+E0240,Diego Hayes,S019,Senior Sales Associate,2023-02-15,Part-time
+E0241,Isla Baker,S019,Senior Sales Associate,2017-04-22,Part-time
+E0242,Hiro Diaz,S019,Sales Associate,2021-07-10,Full-time
+E0243,Diego Lopez,S019,Senior Sales Associate,2020-05-10,Full-time
+E0244,Alicia Tan,S020,Tech Specialist,2022-01-21,Part-time
+E0245,Grace Ellis,S020,Sales Associate,2020-08-26,Full-time
+E0246,Carmen Young,S020,Sales Associate,2019-02-19,Full-time
+E0247,Xavier Diaz,S020,Sales Associate,2018-08-25,Part-time
+E0248,Wei Baker,S020,Sales Associate,2023-03-26,Full-time
+E0249,Diego Cruz,S020,Sales Associate,2017-05-15,Full-time
+E0250,Ben Baker,S020,Senior Sales Associate,2022-09-11,Part-time
+E0251,Kofi Gupta,S020,Sales Associate,2017-05-30,Full-time
+E0252,Lena Gupta,S020,Tech Specialist,2018-04-28,Part-time
+E0253,Mateo Adams,S020,Sales Associate,2017-08-27,Full-time
+E0254,Ivan Ito,S020,Assistant Store Manager,2017-06-16,Part-time
+E0255,Isla Adams,S020,Sales Associate,2016-04-15,Full-time
+E0256,Umar Adams,S020,Tech Specialist,2022-08-08,Full-time
+E0257,Hana Diaz,S021,Sales Associate,2020-09-20,Part-time
+E0258,Gabe Tan,S021,Senior Sales Associate,2020-01-22,Full-time
+E0259,Carmen Zhang,S021,Senior Sales Associate,2022-11-24,Part-time
+E0260,Tara Okafor,S021,Cashier,2021-11-05,Full-time
+E0261,Zane Nguyen,S021,Sales Associate,2021-05-15,Full-time
+E0262,Elena Grant,S021,Senior Sales Associate,2020-12-21,Full-time
+E0263,Isla Ito,S021,Senior Sales Associate,2016-09-26,Full-time
+E0264,Yara Ueda,S021,Senior Sales Associate,2019-08-24,Full-time
+E0265,Bruno Diaz,S021,Senior Sales Associate,2022-10-15,Part-time
+E0266,Jade Zhang,S021,Sales Associate,2023-05-05,Part-time
+E0267,Alicia Khan,S021,Sales Associate,2018-07-24,Part-time
+E0268,Umar Nguyen,S021,Sales Associate,2017-01-24,Full-time
+E0269,Ethan Cruz,S021,Sales Associate,2017-09-17,Full-time
+E0270,Grace Zhang,S022,Sales Associate,2020-11-03,Part-time
+E0271,Dev Tan,S022,Cashier,2022-03-28,Part-time
+E0272,Hiro Nguyen,S022,Senior Sales Associate,2023-07-07,Full-time
+E0273,Dev Jensen,S022,Tech Specialist,2020-09-28,Full-time
+E0274,Gabe Gupta,S022,Sales Associate,2022-06-25,Full-time
+E0275,Wei Flores,S022,Senior Sales Associate,2017-03-19,Full-time
+E0276,Kofi Hughes,S022,Sales Associate,2019-02-15,Part-time
+E0277,Nina Walsh,S022,Cashier,2022-12-21,Full-time
+E0278,Rosa Adams,S022,Sales Associate,2023-05-18,Full-time
+E0279,Vera Lopez,S022,Tech Specialist,2019-06-19,Full-time
+E0280,Zane Cruz,S022,Cashier,2022-05-08,Full-time
+E0281,Farid Zhang,S022,Senior Sales Associate,2016-05-05,Full-time
+E0282,Vera Foster,S022,Sales Associate,2021-02-01,Full-time
+E0283,Mateo Cruz,S023,Tech Specialist,2022-05-13,Part-time
+E0284,Dev Walsh,S023,Sales Associate,2022-12-05,Full-time
+E0285,Fatima Ueda,S023,Sales Associate,2020-10-02,Full-time
+E0286,Hiro Lopez,S023,Sales Associate,2021-09-29,Full-time
+E0287,Lena Patel,S023,Sales Associate,2023-08-11,Full-time
+E0288,Zane Ueda,S023,Sales Associate,2018-06-22,Full-time
+E0289,Isla Brooks,S023,Sales Associate,2018-05-15,Full-time
+E0290,Fatima Zhang,S024,Sales Associate,2016-02-01,Full-time
+E0291,Omar Reyes,S024,Sales Associate,2021-12-21,Full-time
+E0292,Elena Murphy,S024,Tech Specialist,2019-12-21,Part-time
+E0293,Diego Hayes,S024,Sales Associate,2016-03-17,Full-time
+E0294,Kofi Murphy,S024,Sales Associate,2020-10-24,Part-time
+E0295,Zane Adams,S024,Sales Associate,2017-04-16,Part-time
+E0296,Diego Ellis,S024,Sales Associate,2022-12-06,Full-time
+E0297,Grace Hughes,S025,Sales Associate,2020-11-23,Full-time
+E0298,Zane Flores,S025,Sales Associate,2016-11-18,Full-time
+E0299,Kira Cruz,S025,Sales Associate,2019-09-26,Full-time
+E0300,Maya Grant,S025,Sales Associate,2021-09-19,Part-time
+E0301,Jamal Hughes,S025,Sales Associate,2023-03-28,Full-time
+E0302,Mateo Evans,S025,Sales Associate,2017-12-11,Part-time
+E0303,Fatima Okafor,S025,Tech Specialist,2017-12-26,Part-time
+E0304,Kofi Vargas,S025,Tech Specialist,2021-01-12,Full-time
+E0305,Umar Evans,S025,Senior Sales Associate,2023-01-13,Full-time
+E0306,Tara Carter,S025,Senior Sales Associate,2023-01-30,Full-time
+E0307,Elena Jensen,S025,Sales Associate,2021-09-09,Full-time
+E0308,Sam Cruz,S025,Sales Associate,2020-02-19,Full-time
+E0309,Nina Ueda,S025,Assistant Store Manager,2017-01-04,Full-time
+E0310,Carmen Okafor,S025,Senior Sales Associate,2022-03-20,Part-time
+E0311,Umar Ueda,S025,Senior Sales Associate,2018-02-10,Full-time
+E0312,Chloe Diaz,S025,Sales Associate,2016-09-10,Part-time
+E0313,Gabe Vargas,S025,Cashier,2016-12-11,Full-time
+E0314,Chloe Reyes,S025,Sales Associate,2020-11-28,Full-time
+E0315,Sam Murphy,S025,Sales Associate,2020-03-07,Full-time
+E0316,Dev Carter,S025,Sales Associate,2022-09-14,Full-time
+E0317,Grace Singh,S025,Sales Associate,2019-09-12,Full-time
+E0318,Mateo Flores,S026,Sales Associate,2023-05-13,Full-time
+E0319,Jamal Hayes,S026,Sales Associate,2023-06-11,Full-time
+E0320,Zane Evans,S026,Assistant Store Manager,2023-10-31,Full-time
+E0321,Jade Murphy,S026,Assistant Store Manager,2019-06-22,Full-time
+E0322,Hana Cruz,S026,Sales Associate,2017-06-07,Full-time
+E0323,Ben Lopez,S026,Sales Associate,2020-01-22,Full-time
+E0324,Fatima Gupta,S026,Assistant Store Manager,2019-10-31,Full-time
+E0325,Sam Flores,S026,Sales Associate,2016-11-12,Part-time
+E0326,Hana Baker,S026,Senior Sales Associate,2022-01-19,Full-time
+E0327,Isla Ueda,S026,Cashier,2022-12-06,Full-time
+E0328,Nina Carter,S026,Sales Associate,2023-10-08,Part-time
+E0329,Alicia Lopez,S026,Tech Specialist,2016-06-27,Full-time
+E0330,Nina Jensen,S026,Sales Associate,2020-12-24,Part-time
+E0331,Ivan Hughes,S027,Tech Specialist,2018-08-16,Full-time
+E0332,Maya Lopez,S027,Cashier,2021-04-05,Full-time
+E0333,Diego Brooks,S027,Senior Sales Associate,2020-12-09,Full-time
+E0334,Alicia Foster,S027,Sales Associate,2021-11-30,Part-time
+E0335,Quinn Baker,S027,Cashier,2017-07-20,Full-time
+E0336,Grace Young,S027,Cashier,2022-03-21,Part-time
+E0337,Farid Brooks,S027,Cashier,2019-03-13,Full-time
+E0338,Jamal Ellis,S027,Sales Associate,2021-10-03,Full-time
+E0339,Chloe Grant,S027,Assistant Store Manager,2018-06-28,Full-time
+E0340,Zane Reyes,S027,Sales Associate,2016-08-06,Full-time
+E0341,Xavier Hughes,S027,Sales Associate,2016-11-30,Full-time
+E0342,Vera Carter,S027,Assistant Store Manager,2023-04-16,Full-time
+E0343,Isla Brooks,S027,Sales Associate,2021-04-19,Part-time
+E0344,Farid Adams,S028,Sales Associate,2016-01-22,Full-time
+E0345,Mateo Reyes,S028,Cashier,2022-02-25,Full-time
+E0346,Tara Diaz,S028,Tech Specialist,2018-08-31,Full-time
+E0347,Diego Cruz,S028,Sales Associate,2022-12-26,Full-time
+E0348,Ivan Adams,S028,Cashier,2022-09-10,Full-time
+E0349,Sam Nguyen,S028,Senior Sales Associate,2017-08-11,Full-time
+E0350,Alicia Foster,S028,Sales Associate,2022-05-26,Full-time
+E0351,Elena Reyes,S028,Sales Associate,2020-01-17,Full-time
+E0352,Jade Adams,S028,Tech Specialist,2021-09-10,Full-time
+E0353,Yara Lopez,S028,Senior Sales Associate,2023-02-16,Full-time
+E0354,Wei Hughes,S028,Sales Associate,2016-10-03,Part-time
+E0355,Vera Evans,S028,Senior Sales Associate,2022-07-11,Full-time
+E0356,Leo Ellis,S028,Senior Sales Associate,2023-03-17,Part-time
+E0357,Ethan Vargas,S029,Senior Sales Associate,2023-10-19,Full-time
+E0358,Carmen Jensen,S029,Sales Associate,2021-02-17,Full-time
+E0359,Umar Hayes,S029,Tech Specialist,2016-06-20,Full-time
+E0360,Ethan Ito,S029,Sales Associate,2022-02-02,Full-time
+E0361,Wei Flores,S029,Senior Sales Associate,2019-03-17,Part-time
+E0362,Rosa Diaz,S029,Cashier,2019-09-21,Part-time
+E0363,Chloe Grant,S029,Sales Associate,2020-06-26,Part-time
+E0364,Fatima Young,S030,Sales Associate,2018-02-04,Full-time
+E0365,Rosa Carter,S030,Assistant Store Manager,2021-10-27,Full-time
+E0366,Mateo Ellis,S030,Sales Associate,2020-10-29,Full-time
+E0367,Farid Khan,S030,Sales Associate,2017-02-24,Full-time
+E0368,Bruno Foster,S030,Sales Associate,2022-10-04,Full-time
+E0369,Wei Ueda,S030,Sales Associate,2016-06-22,Part-time
+E0370,Elena Walsh,S030,Sales Associate,2016-08-22,Full-time
+E0371,Nadia Rahman,S013,Sales Associate,2026-01-05,Full-time

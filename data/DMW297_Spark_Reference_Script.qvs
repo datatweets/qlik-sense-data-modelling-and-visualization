@@ -1,0 +1,146 @@
+///$tab Main
+// =====================================================================
+//  Spark Script Lab  |  DMW297 Beginner Data Modelling with Qlik Sense
+//  Reference solution - build it step by step in Modules 6 to 8
+// =====================================================================
+SET ThousandSep=',';
+SET DecimalSep='.';
+SET MoneyThousandSep=',';
+SET MoneyDecimalSep='.';
+SET MoneyFormat='$ ###0.00;-$ ###0.00';
+SET TimeFormat='h:mm:ss TT';
+SET DateFormat='YYYY-MM-DD';
+SET TimestampFormat='YYYY-MM-DD h:mm:ss[.fff] TT';
+SET FirstWeekDay=0;
+SET BrokenWeeks=1;
+SET ReferenceDay=0;
+SET FirstMonthOfYear=1;
+SET CollationLocale='en-US';
+SET CreateSearchIndexOnReload=1;
+SET MonthNames='Jan;Feb;Mar;Apr;May;Jun;Jul;Aug;Sep;Oct;Nov;Dec';
+SET LongMonthNames='January;February;March;April;May;June;July;August;September;October;November;December';
+SET DayNames='Mon;Tue;Wed;Thu;Fri;Sat;Sun';
+SET LongDayNames='Monday;Tuesday;Wednesday;Thursday;Friday;Saturday;Sunday';
+SET NumericalAbbreviation='3:k;6:M;9:G;12:T;15:P;18:E;21:Z;24:Y;-3:m;-6:μ;-9:n;-12:p;-15:f;-18:a;-21:z;-24:y';
+
+// Where our files live. Change this one line if your space is not called "Trial".
+SET vSource = 'lib://Trial:DataFiles';
+
+///$tab Sales
+// ---------------------------------------------------------------------
+// FACT TABLE: Sales  (one row per transaction, 632,313 rows)
+// ---------------------------------------------------------------------
+Sales:
+LOAD
+    TransactionID,
+    "Date"                AS SaleDate,        // rename: "Date" is a reserved-looking name
+    Date_monthLabel       AS Month,
+    Date_quarterLabel     AS Quarter,
+    Date_year             AS Year,
+    Date_yearMonth        AS YearMonth,
+    StoreID,                                  // key -> Stores
+    ProductID,                                // key -> Products
+    EmployeeID,                               // key -> Employees
+    Quantity,
+    UnitPrice,
+    DiscountPct,
+    TotalAmount,
+    PaymentMethod,
+    /* ---- calculated fields (Module 8) ---- */
+    Quantity * UnitPrice                             AS GrossAmount,
+    Round(Quantity * UnitPrice - TotalAmount, 0.01)  AS DiscountAmount,
+    If(DiscountPct > 0, 'Discounted', 'Full price')  AS PriceType
+FROM [$(vSource)/Sales.qvd] (qvd);
+
+///$tab Products
+// ---------------------------------------------------------------------
+// DIMENSION: Products (245 rows)
+// ---------------------------------------------------------------------
+Products:
+LOAD
+    ProductID,
+    ProductName,
+    Category,
+    SubCategory,
+    Brand,
+    UnitCost,
+    RetailPrice,
+    MarginPct,
+    Supplier,
+    If(MarginPct >= 20, 'High',
+       If(MarginPct >= 10, 'Medium', 'Low'))  AS MarginBand
+FROM [$(vSource)/Products.qvd] (qvd);
+
+///$tab Stores
+// ---------------------------------------------------------------------
+// DIMENSION: Stores (30 rows)
+// ---------------------------------------------------------------------
+Stores:
+LOAD
+    StoreID,
+    StoreName,
+    City,
+    State,
+    Region,                                   // key -> Regions
+    StoreType,
+    OpenDate,
+    SquareFootage,
+    StoreManager
+FROM [$(vSource)/Stores.qvd] (qvd);
+
+///$tab Regions
+// ---------------------------------------------------------------------
+// DIMENSION: Regions - from an Excel workbook (Module 7)
+// ---------------------------------------------------------------------
+Regions:
+LOAD
+    Region,
+    RegionalDirector,
+    HeadOffice,
+    TimeZone,
+    SalesTarget2025
+FROM [$(vSource)/Spark_Regions.xlsx]
+(ooxml, embedded labels, table is Regions);
+
+///$tab Employees
+// ---------------------------------------------------------------------
+// DIMENSION: Employees - from a CSV file with known quality issues
+// ---------------------------------------------------------------------
+// Helper: the list of employees that actually appear in Sales
+SalesEmployees:
+LOAD DISTINCT EmployeeID AS SalesEmployeeID
+RESIDENT Sales;
+
+Employees:
+LOAD DISTINCT                                        // fix 1: removes the duplicated E0101 row
+    EmployeeID,
+    Capitalize(Trim(EmployeeName))   AS EmployeeName, // fix 2+3: spaces and UPPER CASE names
+    Upper(StoreID)                   AS HomeStoreID,  // fix 4: 's007' -> 'S007'; renamed to avoid a loop
+    JobTitle,
+    If(Len(Trim(HireDate)) = 0, Null(),
+       Date(Date#(HireDate, 'YYYY-MM-DD')))  AS HireDate,
+    If(Len(Trim(HireDate)) = 0, 'Missing hire date', 'OK') AS HireDateCheck, // fix 5: flag, do not hide
+    EmploymentType,
+    If(Exists(SalesEmployeeID, EmployeeID), 'Yes', 'No') AS HasSales        // fix 6: new hire, no sales yet
+FROM [$(vSource)/Spark_Employees.csv]
+(txt, utf8, embedded labels, delimiter is ',', msq);
+
+DROP TABLE SalesEmployees;                           // helper no longer needed
+
+///$tab Checks
+// ---------------------------------------------------------------------
+// DATA QUALITY CHECKS - results appear in the load progress / Output pane
+// ---------------------------------------------------------------------
+LET vSalesRows    = NoOfRows('Sales');
+LET vProductRows  = NoOfRows('Products');
+LET vStoreRows    = NoOfRows('Stores');
+LET vRegionRows   = NoOfRows('Regions');
+LET vEmployeeRows = NoOfRows('Employees');
+
+TRACE ============ DATA QUALITY SUMMARY ============;
+TRACE Sales rows ....... $(vSalesRows)    (expected 632313);
+TRACE Products rows .... $(vProductRows)  (expected 245);
+TRACE Stores rows ...... $(vStoreRows)    (expected 30);
+TRACE Regions rows ..... $(vRegionRows)   (expected 5);
+TRACE Employees rows ... $(vEmployeeRows) (expected 371 after DISTINCT);
+TRACE ===============================================;
