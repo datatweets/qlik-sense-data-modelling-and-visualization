@@ -3,6 +3,8 @@
 //  Spark Script Lab  |  DMW297 Beginner Data Modelling with Qlik Sense
 //  Reference solution - build it step by step in Modules 6 to 8
 // =====================================================================
+// Default settings Qlik writes into every new app: number, money and date
+// formats, month and day names. Leave them as they are.
 SET ThousandSep=',';
 SET DecimalSep='.';
 SET MoneyThousandSep=',';
@@ -47,9 +49,9 @@ LOAD
     TotalAmount,
     PaymentMethod,
     /* ---- calculated fields (Module 8) ---- */
-    Quantity * UnitPrice                             AS GrossAmount,
-    Round(Quantity * UnitPrice - TotalAmount, 0.01)  AS DiscountAmount,
-    If(DiscountPct > 0, 'Discounted', 'Full price')  AS PriceType
+    Quantity * UnitPrice                             AS GrossAmount,     // value before any discount
+    Round(Quantity * UnitPrice - TotalAmount, 0.01)  AS DiscountAmount,  // gross minus what was paid
+    If(DiscountPct > 0, 'Discounted', 'Full price')  AS PriceType        // a label for filter panes
 FROM [$(vSource)/Sales.qvd] (qvd);
 
 ///$tab Products
@@ -67,8 +69,8 @@ LOAD
     RetailPrice,
     MarginPct,
     Supplier,
-    If(MarginPct >= 20, 'High',
-       If(MarginPct >= 10, 'Medium', 'Low'))  AS MarginBand
+    If(MarginPct >= 20, 'High',                       // 20% or more   -> High
+       If(MarginPct >= 10, 'Medium', 'Low'))  AS MarginBand  // 10% up to 20% -> Medium, below -> Low
 FROM [$(vSource)/Products.qvd] (qvd);
 
 ///$tab Stores
@@ -101,12 +103,14 @@ LOAD
     SalesTarget2025
 FROM [$(vSource)/Spark_Regions.xlsx]
 (ooxml, embedded labels, table is Regions);
+// ooxml = Excel .xlsx | embedded labels = row 1 holds the field names | table is = sheet name
 
 ///$tab Employees
 // ---------------------------------------------------------------------
 // DIMENSION: Employees - from a CSV file with known quality issues
 // ---------------------------------------------------------------------
-// Helper: the list of employees that actually appear in Sales
+// Helper: the list of employees that actually appear in Sales.
+// RESIDENT means "read from a table already loaded above", not from a file.
 SalesEmployees:
 LOAD DISTINCT EmployeeID AS SalesEmployeeID
 RESIDENT Sales;
@@ -115,15 +119,17 @@ Employees:
 LOAD DISTINCT                                        // fix 1: removes the duplicated E0101 row
     EmployeeID,
     Capitalize(Trim(EmployeeName))   AS EmployeeName, // fix 2+3: spaces and UPPER CASE names
-    Upper(StoreID)                   AS HomeStoreID,  // fix 4: 's007' -> 'S007'; renamed to avoid a loop
+    Upper(StoreID)                   AS HomeStoreID,  // fix 4: 's007' -> 'S007'; renamed so it no longer
+                                                      //        matches Sales.StoreID (no synthetic key)
     JobTitle,
-    If(Len(Trim(HireDate)) = 0, Null(),
-       Date(Date#(HireDate, 'YYYY-MM-DD')))  AS HireDate,
+    If(Len(Trim(HireDate)) = 0, Null(),               // empty text -> a real null
+       Date(Date#(HireDate, 'YYYY-MM-DD')))  AS HireDate, // Date# reads the text as a date
     If(Len(Trim(HireDate)) = 0, 'Missing hire date', 'OK') AS HireDateCheck, // fix 5: flag, do not hide
     EmploymentType,
-    If(Exists(SalesEmployeeID, EmployeeID), 'Yes', 'No') AS HasSales        // fix 6: new hire, no sales yet
+    If(Exists(SalesEmployeeID, EmployeeID), 'Yes', 'No') AS HasSales        // fix 6: Exists() = is this ID in the helper list?
 FROM [$(vSource)/Spark_Employees.csv]
 (txt, utf8, embedded labels, delimiter is ',', msq);
+// txt = text file | utf8 = character set | delimiter is ',' = comma-separated | msq = values may be in "quotes"
 
 DROP TABLE SalesEmployees;                           // helper no longer needed
 
@@ -131,12 +137,14 @@ DROP TABLE SalesEmployees;                           // helper no longer needed
 // ---------------------------------------------------------------------
 // DATA QUALITY CHECKS - results appear in the load progress / Output pane
 // ---------------------------------------------------------------------
+// NoOfRows('Table') counts the rows of a loaded table; LET stores the result.
 LET vSalesRows    = NoOfRows('Sales');
 LET vProductRows  = NoOfRows('Products');
 LET vStoreRows    = NoOfRows('Stores');
 LET vRegionRows   = NoOfRows('Regions');
 LET vEmployeeRows = NoOfRows('Employees');
 
+// TRACE writes a line to the load log; $(...) inserts the variable's value.
 TRACE ============ DATA QUALITY SUMMARY ============;
 TRACE Sales rows ....... $(vSalesRows)    (expected 632313);
 TRACE Products rows .... $(vProductRows)  (expected 245);
