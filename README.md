@@ -9,6 +9,8 @@ Workbooks, slides and lab data for two one-day, hands-on Qlik Sense courses run 
 
 No experience with Qlik is needed. Day 1 is helpful for Day 2 but not required.
 
+**Qlik Sense or Qlik Cloud Analytics?** The same product. Qlik Sense is the name in the course titles; Qlik Cloud Analytics is the cloud service you sign in to, where Qlik Sense apps run.
+
 ## What's in this repository
 
 | Folder | File | Use it for |
