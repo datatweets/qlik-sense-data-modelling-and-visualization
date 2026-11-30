@@ -32,11 +32,67 @@ The Spark Electronics tables (`Sales.qvd`, `Products.qvd`, `Stores.qvd`) are not
 
 ## Before the class
 
-1. **Start a free Qlik Cloud Analytics trial**: go to [qlik.com](https://www.qlik.com), click **Try for free** and sign up with your work e-mail, at least three working days before Day 1. Sign in once to check it works. The trial lasts 30 days, so you can keep practising after the course.
-2. **Check the sample data.** In your tenant, open **Catalog** and look for `Sales.qvd`, `Products.qvd` and `Stores.qvd` in the **Trial** space.
+1. **Create your free Qlik Cloud account** at least three working days before Day 1. Follow the [step-by-step guide below](#create-your-free-qlik-cloud-account).
+2. **Check the sample data** in your new account ([step 5 of the guide](#step-5-check-the-sample-data)).
 3. **Download this repository** and unzip it somewhere easy to find, such as your Desktop.
 4. **Use Chrome or Edge.**
 5. **For the online class:** if you can, use two monitors: the trainer's shared screen on one, your own Qlik on the other. Otherwise, split one screen side by side. Test your camera, microphone and screen sharing: you will share your screen when you get stuck and at checkpoints.
+
+## Create your free Qlik Cloud account
+
+You need your own Qlik Cloud account for the labs. The free trial lasts **30 days**, needs **no credit card**, and takes about 10 minutes to set up. Keep it after the course to practise.
+
+### Step 1: Open the free-trial page
+
+Go to **[qlik.com/us/free-trial](https://www.qlik.com/us/free-trial)**, or open [qlik.com](https://www.qlik.com) and click **Try for Free**. Under **Qlik Cloud Analytics Trial** (1), click **Try for Free** (2).
+
+Choose the **Qlik Cloud Analytics** trial, not the Qlik Talend Cloud trial on the left. That one is a different product.
+
+![The Qlik Free Trials page: (1) the Qlik Cloud Analytics Trial card, (2) its Try for Free button.](images/account/1_free_trials_page.jpg)
+
+### Step 2: Fill in the form
+
+Type your **first name**, **last name** and **business e-mail** (1), then click **Next (1 of 2)** (2). The grey text in the boxes is only an example.
+
+On the second page, enter your **company name**, **phone number**, **job title** and **country**, then submit the form.
+
+Use your work e-mail: the form asks for a business address, and a personal address may not be accepted.
+
+![The trial form: (1) name and business e-mail, (2) Next.](images/account/2_trial_form.jpg)
+
+### Step 3: Activate your account
+
+1. Qlik sends you an e-mail. Open it and click the activation link. If it hasn't arrived after 10 minutes, check your spam or junk folder.
+2. Create your password.
+3. If you are asked to choose a **region**, choose the one closest to you. In Malaysia, that is **Singapore**.
+4. Wait a minute or two while Qlik sets up your own Qlik Cloud site, called a **tenant**.
+
+When it opens, **bookmark the address**. It looks like `https://<your-tenant>.<region>.qlikcloud.com`, and it is the link you sign in to during the class.
+
+### Step 4: Your first look at Qlik Cloud
+
+You land on **Home**. The bar at the top shows how many days are left in your trial (1). In the menu on the left, click **Catalog** (2).
+
+![Qlik Cloud Home: (1) days left in your free trial, (2) Catalog.](images/account/3_qlik_cloud_home.jpg)
+
+### Step 5: Check the sample data
+
+1. In **Catalog**, click the **list view** icon at the top right (1).
+2. Every item lives in the **Trial** space (2).
+3. Find **Stores.qvd** (3). Scroll down to see **Sales.qvd** and **Products.qvd**. The app **Spark Electronics – Sales Dashboard** is at the top.
+
+![Catalog in list view: (1) list view, (2) the Trial space, (3) one of the three QVD datasets.](images/account/4_catalog_sample_data.jpg)
+
+You are ready. The day before Day 1, sign in once more to check everything still works.
+
+### If something goes wrong
+
+| Problem | What to do |
+|---|---|
+| No activation e-mail after 10 minutes | Check your spam or junk folder. Then try the form again with the same e-mail. |
+| The form doesn't accept your e-mail | Use your work e-mail address, not a personal one. |
+| The QVD files or the sample app are missing | Tell your trainer before the class. There is a fallback. |
+| Your trial has expired | Start a new trial with a different e-mail address. It takes about 10 minutes. |
 
 ## Timetable (both days)
 
