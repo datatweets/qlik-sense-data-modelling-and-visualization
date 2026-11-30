@@ -1,4 +1,4 @@
-# Qlik Sense Beginner Pathway: student materials
+# Qlik Sense Data Modelling and Visualization: student materials
 
 Workbooks, slides and lab data for two one-day, hands-on Qlik Sense courses run by Abundent Academy on Qlik Cloud.
 
