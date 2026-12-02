@@ -1,0 +1,14 @@
+// Lab 8 (8.5) - add a new last section called "Checks" with this
+LET vSalesRows    = NoOfRows('Sales');
+LET vProductRows  = NoOfRows('Products');
+LET vStoreRows    = NoOfRows('Stores');
+LET vRegionRows   = NoOfRows('Regions');
+LET vEmployeeRows = NoOfRows('Employees');
+
+TRACE ============ DATA QUALITY SUMMARY ============;
+TRACE Sales rows ....... $(vSalesRows)    (expected 632313);
+TRACE Products rows .... $(vProductRows)  (expected 245);
+TRACE Stores rows ...... $(vStoreRows)    (expected 30);
+TRACE Regions rows ..... $(vRegionRows)   (expected 5);
+TRACE Employees rows ... $(vEmployeeRows) (expected 371 after DISTINCT);
+TRACE ===============================================;

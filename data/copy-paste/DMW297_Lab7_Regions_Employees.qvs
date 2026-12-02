@@ -1,0 +1,22 @@
+// Lab 7B - section "Regions" (Excel)
+Regions:
+LOAD
+    Region,
+    RegionalDirector,
+    HeadOffice,
+    "TimeZone",
+    SalesTarget2025
+FROM [$(vSource)/Spark_Regions.xlsx]
+(ooxml, embedded labels, table is Regions);
+
+// Lab 7B - section "Employees" (CSV, loaded exactly as the file arrives)
+Employees:
+LOAD
+    EmployeeID,
+    EmployeeName,
+    StoreID,
+    JobTitle,
+    HireDate,
+    EmploymentType
+FROM [$(vSource)/Spark_Employees.csv]
+(txt, utf8, embedded labels, delimiter is ',', msq);

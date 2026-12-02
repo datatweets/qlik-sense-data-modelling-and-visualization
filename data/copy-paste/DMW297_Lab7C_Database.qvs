@@ -1,0 +1,16 @@
+// Lab 7C - section "Database" in the app Spark Database Demo
+LIB CONNECT TO 'Trial:Spark_SQL';        // 1 use a connection by name
+
+Sales:
+LOAD                                     // 3 preceding LOAD: Qlik functions run here
+    TransactionID,
+    Date(SaleDate)          AS SaleDate,
+    Upper(PaymentMethod)    AS PaymentMethod,
+    TotalAmount;
+SQL SELECT                               // 2 the database runs this part
+    transaction_id  AS "TransactionID",
+    sale_date       AS "SaleDate",
+    payment_method  AS "PaymentMethod",
+    total_amount    AS "TotalAmount"
+FROM sales.transactions
+WHERE sale_date >= '2025-01-01';         //   filter in the database = less data to move

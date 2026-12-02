@@ -1,0 +1,5 @@
+// Lab 6A - change line 7 of the Main section to:
+SET DateFormat='YYYY-MM-DD';
+
+// Lab 6B - add this as the last line of the Main section:
+SET vSource = 'lib://Trial:DataFiles';

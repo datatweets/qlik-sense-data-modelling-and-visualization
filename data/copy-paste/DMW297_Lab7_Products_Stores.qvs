@@ -1,0 +1,31 @@
+// Lab 7A - after "Select data" + "Add", tidy each section so it looks like this.
+
+// Section "Products"
+Products:
+LOAD
+    ProductID,
+    ProductName,
+    Category,
+    SubCategory,
+    Brand,
+    UnitCost,
+    RetailPrice,
+    MarginPct,
+    Supplier
+FROM [$(vSource)/Products.qvd]
+(qvd);
+
+// Section "Stores"
+Stores:
+LOAD
+    StoreID,
+    StoreName,
+    City,
+    State,
+    Region,
+    StoreType,
+    OpenDate,
+    SquareFootage,
+    StoreManager
+FROM [$(vSource)/Stores.qvd]
+(qvd);

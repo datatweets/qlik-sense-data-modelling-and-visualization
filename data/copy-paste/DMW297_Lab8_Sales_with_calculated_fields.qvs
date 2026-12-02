@@ -1,0 +1,23 @@
+// Lab 8 (8.2) - replace the whole "Sales" section with this
+// ---------------------------------------------------------------------
+// FACT TABLE: Sales  (one row per transaction, 632,313 rows)
+// ---------------------------------------------------------------------
+Sales:
+LOAD
+    TransactionID,
+    "Date"           AS SaleDate,
+    Date_yearMonth   AS YearMonth,
+    StoreID,
+    ProductID,
+    EmployeeID,
+    Quantity,
+    UnitPrice,
+    DiscountPct,
+    TotalAmount,
+    PaymentMethod,
+    /* ---- calculated fields ---- */
+    Quantity * UnitPrice                             AS GrossAmount,
+    Round(Quantity * UnitPrice - TotalAmount, 0.01)  AS DiscountAmount,
+    If(DiscountPct > 0, 'Discounted', 'Full price')  AS PriceType
+FROM [$(vSource)/Sales.qvd]
+(qvd);

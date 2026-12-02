@@ -1,0 +1,18 @@
+// ---------------------------------------------------------------------
+// FACT TABLE: Sales  (one row per transaction, 632,313 rows)
+// ---------------------------------------------------------------------
+Sales:                                   // 1 table label, ends with a colon
+LOAD                                     // 2 the LOAD keyword
+    TransactionID,                       // 3 one field per line, comma-separated
+    "Date"           AS SaleDate,        // 4 AS renames a field
+    Date_yearMonth   AS YearMonth,
+    StoreID,                             //   key -> Stores
+    ProductID,                           //   key -> Products
+    EmployeeID,                          //   key -> Employees
+    Quantity,
+    UnitPrice,
+    DiscountPct,
+    TotalAmount,
+    PaymentMethod                        // 5 no comma after the last field
+FROM [$(vSource)/Sales.qvd]              // 6 where: the folder in vSource + the file
+(qvd);                                   // 7 format, then a semicolon ends the statement

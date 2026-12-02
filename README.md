@@ -23,7 +23,8 @@ No experience with Qlik is needed. Day 1 is helpful for Day 2 but not required.
 | `data/` | [Spark_Regions.xlsx](data/Spark_Regions.xlsx) | Day 1, Module 7 |
 | `data/` | [NexaMem_Order_Analytics.xlsx](data/NexaMem_Order_Analytics.xlsx) | Day 2 case study (and a Day 1 stretch exercise) |
 | `data/` | [DMW297_Spark_Reference_Script.qvs](data/DMW297_Spark_Reference_Script.qvs) | Day 1 finished script. Open it only if you get stuck |
-| | [Data_Pack.zip](Data_Pack.zip) | All four data files in one download |
+| `data/copy-paste/` | [9 script files](data/copy-paste/) | Day 1, Modules 6–8: every piece of script the labs ask you to paste, one file per step |
+| | [Data_Pack.zip](Data_Pack.zip) | All the data and script files in one download |
 
 The Spark Electronics tables (`Sales.qvd`, `Products.qvd`, `Stores.qvd`) are not in this repository. They come with every Qlik Cloud trial, in the space called **Trial**.
 
@@ -95,6 +96,26 @@ You are ready. The day before Day 1, sign in once more to check everything still
 | The form doesn't accept your e-mail | Use your work e-mail address, not a personal one. |
 | The QVD files or the sample app are missing | Tell your trainer before the class. There is a fallback. |
 | Your trial has expired | Start a new trial with a different e-mail address. It takes about 10 minutes. |
+
+## Course database (Day 1, Lab 7C)
+
+In Lab 7C you connect Qlik to a small PostgreSQL database in the cloud. The login is read-only: it can read two demo tables and nothing else. Type these values exactly as shown (workbook, Lab 7C, steps 4–5):
+
+| Box in Qlik | Value |
+|---|---|
+| Host name | `aws-1-ap-southeast-1.pooler.supabase.com` |
+| Port | `5432` |
+| Database | `postgres` |
+| User name | `qlik_reader.pnplpoazwzfsxuqwcsit` |
+| Password | *Your trainer adds the password here before the class.* |
+| SSL Mode | `require` |
+| Name | `Spark_SQL` |
+
+## How to copy a script file
+
+1. Open the `data/copy-paste/` folder above and click the file the workbook names.
+2. Click the **Copy raw file** icon at the top right of the file preview.
+3. In Qlik, click inside the script and press **Ctrl + V** (Mac: **Cmd + V**).
 
 ## Timetable (both days)
 

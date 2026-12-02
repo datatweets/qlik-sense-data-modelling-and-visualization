@@ -1,0 +1,16 @@
+// Lab 8 (8.2) - replace the whole "Products" section with this
+Products:
+LOAD
+    ProductID,
+    ProductName,
+    Category,
+    SubCategory,
+    Brand,
+    UnitCost,
+    RetailPrice,
+    MarginPct,
+    Supplier,
+    If(MarginPct >= 20, 'High',
+       If(MarginPct >= 10, 'Medium', 'Low'))  AS MarginBand
+FROM [$(vSource)/Products.qvd]
+(qvd);

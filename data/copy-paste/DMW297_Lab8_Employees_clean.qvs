@@ -1,0 +1,21 @@
+// Lab 8 (8.5) - replace the whole "Employees" section with this
+// Helper: the list of employees that actually appear in Sales
+SalesEmployees:
+LOAD DISTINCT EmployeeID AS SalesEmployeeID
+RESIDENT Sales;
+
+Employees:
+LOAD DISTINCT                                         // fix 1: drops the duplicated E0101 row
+    EmployeeID,
+    Capitalize(Trim(EmployeeName))   AS EmployeeName, // fix 2+3: extra spaces, UPPER CASE
+    Upper(StoreID)                   AS HomeStoreID,  // fix 4: 's007' -> 'S007', renamed: no synthetic key
+    JobTitle,
+    If(Len(Trim(HireDate)) = 0, Null(),
+       Date(Date#(HireDate, 'YYYY-MM-DD')))                AS HireDate,
+    If(Len(Trim(HireDate)) = 0, 'Missing hire date', 'OK') AS HireDateCheck, // fix 5: flag, don't hide
+    EmploymentType,
+    If(Exists(SalesEmployeeID, EmployeeID), 'Yes', 'No')   AS HasSales       // fix 6: new hire
+FROM [$(vSource)/Spark_Employees.csv]
+(txt, utf8, embedded labels, delimiter is ',', msq);
+
+DROP TABLE SalesEmployees;                            // helper no longer needed
