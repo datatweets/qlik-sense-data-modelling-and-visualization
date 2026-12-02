@@ -24,7 +24,8 @@ No experience with Qlik is needed. Day 1 is helpful for Day 2 but not required.
 | `data/` | [NexaMem_Order_Analytics.xlsx](data/NexaMem_Order_Analytics.xlsx) | Day 2 case study (and a Day 1 stretch exercise) |
 | `data/` | [DMW297_Spark_Reference_Script.qvs](data/DMW297_Spark_Reference_Script.qvs) | Day 1 finished script. Open it only if you get stuck |
 | `data/copy-paste/` | [9 script files](data/copy-paste/) | Day 1, Modules 6–8: every piece of script the labs ask you to paste, one file per step |
-| | [Data_Pack.zip](Data_Pack.zip) | All the data and script files in one download |
+| `data/copy-paste/` | [VWQ107_Master_items_and_variables.txt](data/copy-paste/VWQ107_Master_items_and_variables.txt) | Day 2, Labs 5–8: every variable, master measure and master dimension, grouped by lab. Copy from it instead of typing |
+| | [Data_Pack.zip](Data_Pack.zip) | All the data, script and copy-paste files in one download |
 
 The Spark Electronics tables (`Sales.qvd`, `Products.qvd`, `Stores.qvd`) are not in this repository. They come with every Qlik Cloud trial, in the space called **Trial**.
 
@@ -117,6 +118,8 @@ In Lab 7C you connect Qlik to a small PostgreSQL database in the cloud. The logi
 2. Click the **Copy raw file** icon at the top right of the file preview.
 3. In Qlik, click inside the script and press **Ctrl + V** (Mac: **Cmd + V**).
 
+**Day 2:** open `VWQ107_Master_items_and_variables.txt` in a second browser tab and keep it open all afternoon. Select one expression at a time, copy it with **Ctrl + C** (Mac: **Cmd + C**) and paste it into the Qlik box.
+
 ## Timetable (both days)
 
 | Time | |
@@ -139,6 +142,6 @@ In Lab 7C you connect Qlik to a small PostgreSQL database in the cloud. The logi
 
 ## Notes
 
-Screenshots were taken on Qlik Cloud in November 2026. Qlik Cloud is updated often, so a menu may have moved slightly by the time you use it. If your screen looks different, ask your trainer.
+Screenshots were taken on Qlik Cloud in November and December 2026. Qlik Cloud is updated often, so a menu may have moved slightly by the time you use it. If your screen looks different, ask your trainer.
 
 Qlik and Qlik Sense are trademarks of QlikTech International AB. These course materials are produced by Abundent Academy and are not affiliated with or endorsed by Qlik.

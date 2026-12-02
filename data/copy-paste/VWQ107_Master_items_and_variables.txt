@@ -1,0 +1,162 @@
+VWQ107 Beginner Visualization with Qlik Sense
+Master items and variables: copy each value from here instead of typing it.
+Workbook: Lab 5, Parts B and C (and the "Master items this lab needs" row of every later lab).
+
+How to copy one value: select the text after "Expression:" (or "Definition:"),
+press Ctrl + C (Mac: Cmd + C), click in the Qlik box, press Ctrl + V (Mac: Cmd + V).
+
+
+==================================================================
+VARIABLES   (Lab 5, Part B)   Assets > Variables > Create new
+==================================================================
+
+Name:        vReturnRateTarget
+Definition:  0.005
+Description: Max acceptable return rate (0.5%)
+
+Name:        vOnTimeTarget
+Definition:  0.90
+Description: On-time delivery target (90%)
+
+Name:        vYieldTarget
+Definition:  0.97
+Description: SMT first-pass yield target (97%)
+
+Name:        vMarginTarget
+Definition:  0.35
+Description: Gross margin % target (35%)
+
+
+==================================================================
+MASTER MEASURES   (Lab 5, Part C)   Master items > Measures > Create new
+"Format" = Number formatting in the dialog. "Auto" = leave it as it is.
+==================================================================
+
+--- Lab 5 ---
+
+Name:       Sales
+Expression: Sum(SalesAmount)
+Format:     Auto
+
+Name:       Orders
+Expression: Count(DISTINCT OrderID)
+Format:     Number, 1,000
+
+Name:       Units Shipped
+Expression: Sum(Quantity)
+Format:     Number, 1,000
+
+Name:       Units Returned
+Expression: Sum(ReturnQty)
+Format:     Number, 1,000
+
+Name:       Return Rate %
+Expression: Sum(ReturnQty) / Sum(Quantity)
+Format:     Number, 12.34%
+
+Name:       RMA Count
+Expression: Count(DISTINCT RMAID)
+Format:     Number, 1,000
+
+--- Lab 6A (Shipments) ---
+
+Name:       Shipments
+Expression: Count(DISTINCT ShipmentID)
+Format:     Number, 1,000
+
+Name:       On-Time Delivery %
+Expression: Count(DISTINCT {<OnTime={'Yes'}>} ShipmentID) / Count(DISTINCT ShipmentID)
+Format:     Number, 12.3%
+
+Name:       Avg Days to Ship
+Expression: Avg(DaysToShip)
+Format:     Number, 1,000.1
+
+Name:       Avg Transit Days
+Expression: Avg(TransitDays)
+Format:     Number, 1,000.1
+
+Name:       Freight Cost
+Expression: Sum(FreightCost)
+Format:     Auto
+
+--- Lab 6B (Product Category Sales) ---
+
+Name:       Gross Margin
+Expression: Sum(SalesAmount) - Sum(CostAmount)
+Format:     Auto
+
+Name:       Gross Margin %
+Expression: (Sum(SalesAmount) - Sum(CostAmount)) / Sum(SalesAmount)
+Format:     Number, 12.3%
+
+--- Lab 6C (Customer Segment Sales) ---
+
+Name:       Customers
+Expression: Count(DISTINCT CustomerID)
+Format:     Number, 1,000
+
+Name:       Avg Order Value
+Expression: Sum(SalesAmount) / Count(DISTINCT OrderID)
+Format:     Auto
+
+--- Lab 7A (Performance Monitoring) ---
+
+Name:       Sales Target
+Expression: Sum(SalesTarget)
+Format:     Auto
+
+Name:       Sales vs Target %
+Expression: Sum(SalesAmount) / Sum(SalesTarget)
+Format:     Number, 12.3%
+
+Name:       Yield %
+Expression: Sum(UnitsPassed) / Sum(UnitsStarted)
+Format:     Number, 12.34%
+
+--- Optional (not used by the labs) ---
+
+Name:       Units Scrapped
+Expression: Sum(UnitsScrapped)
+Format:     Number, 1,000
+
+
+==================================================================
+MASTER DIMENSIONS   Master items > Dimensions > Create new
+"Single" = one field.  "Drill-down" = several fields in order.
+==================================================================
+
+--- Lab 5 ---
+
+Name:  Category          Single   Field: Category
+Name:  Segment           Single   Field: Segment
+Name:  Year-Month        Single   Field: YearMonth
+Name:  Return Reason     Single   Field: ReturnReason
+
+Name:  Year              Single   Field: type this expression in the Field box:
+=Left(YearMonth, 4)
+
+--- Lab 6A ---
+
+Name:  Ship Mode         Single   Field: ShipMode
+
+--- Lab 6C ---
+
+Name:  Customer          Single   Field: CustomerName
+Name:  Geography drill-down   Drill-down   Fields, in this order: SalesRegion, Country, CustomerName
+
+--- Lab 7A ---
+
+Name:  SMT Line          Single   Field: Line
+
+--- Optional ---
+
+Name:  Product drill-down     Drill-down   Fields, in this order: Category, SubCategory, ProductName
+
+
+==================================================================
+LAB 8C (Case B): a measure typed straight into a chart (fx)
+==================================================================
+
+Label:      Freight per shipment
+Expression: Sum(FreightCost) / Count(DISTINCT ShipmentID)
