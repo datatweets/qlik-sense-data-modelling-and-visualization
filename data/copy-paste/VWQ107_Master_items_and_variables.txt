@@ -133,7 +133,7 @@ Name:  Segment           Single   Field: Segment
 Name:  Year-Month        Single   Field: YearMonth
 Name:  Return Reason     Single   Field: ReturnReason
 
-Name:  Year              Single   Field: type this expression in the Field box:
+Name:  Year              Single   Field: click fx at the end of the Field box, type this, click Apply:
 =Left(YearMonth, 4)
 
 --- Lab 6A ---
